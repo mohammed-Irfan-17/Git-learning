@@ -1,6 +1,6 @@
 class Java{
     public void print(){
-        System.out.println("java");
+        System.out.println("java is running");
     }
 }
 
