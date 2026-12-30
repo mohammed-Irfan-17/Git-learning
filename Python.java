@@ -1,5 +1,6 @@
 public class Python {
     void print(){
-        System.out.print("Python is Running");
+        System.out.println("Python is Running");
+        System.out.print("merged java file perfectly");
     }
 }
