@@ -4,9 +4,9 @@ class Python{
     }
 }
 
-class irfan{
-    public void main(String[] arg){
-     Python p=new Python();
-     p.print();
-    }
-}
+// class irfan{
+//     public void main(String[] arg){
+//      Python p=new Python();
+//      p.print();
+//     }
+// }
